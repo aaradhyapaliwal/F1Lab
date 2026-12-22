@@ -27,7 +27,7 @@ Open the URL printed in the terminal (typically `http://localhost:5173`).
 ## Live Demo
 
 Once deployed to Vercel, the app will be available at:
-`https://f1lab.vercel.app` (or your custom domain)
+`https://f1lab-woad.vercel.app/`
 
 ---
 
