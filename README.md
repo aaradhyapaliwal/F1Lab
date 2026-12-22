@@ -167,40 +167,6 @@ All charts follow the [dataviz method](https://github.com/anthropics/claude-code
 
 ---
 
-## Deployment to Vercel
-
-### Prerequisites
-- GitHub account
-- Vercel account (free tier works)
-
-### Option 1: Vercel Dashboard (Recommended)
-
-1. Push this repository to GitHub (see "Push to GitHub" below)
-2. Go to [vercel.com/new](https://vercel.com/new)
-3. Import your GitHub repository
-4. Vercel auto-detects Vite — settings should be:
-   - **Framework Preset**: Vite
-   - **Build Command**: `npm run build`
-   - **Output Directory**: `dist`
-   - **Install Command**: `npm install`
-5. Click **Deploy**
-
-### Option 2: Vercel CLI
-
-```bash
-# Install Vercel CLI globally
-npm i -g vercel
-
-# Login
-vercel login
-
-# Deploy from project root
-vercel
-
-# For production deploy
-vercel --prod
-```
-
 ### SPA Routing
 The `vercel.json` in this repo handles client-side routing:
 
