@@ -182,37 +182,6 @@ This ensures deep links (e.g., `/#circuit`) work after refresh.
 
 ---
 
-## Push to GitHub
-
-```bash
-# Initialize git (if not already)
-git init
-
-# Add all files
-git add .
-
-# Commit (note: no Co-Authored-By trailer per project policy)
-git commit -m "F1Lab: Race Engineering Simulator — Phase 6 complete
-
-- Procedural F1 car (Three.js primitives, no external models)
-- Custom 7-rule physics engine (aero, tyres, fuel, suspension, brakes, gears)
-- 5 views: Showcase, Garage, Circuit, Wind Tunnel, Strategy
-- Guided 6-step demo tour
-- Live telemetry charts at ~10 Hz (Recharts)
-- Strategy optimizer with 5×5 grid search + refinement
-- Vercel-ready SPA build"
-
-# Add remote (replace with your repo URL)
-git remote add origin https://github.com/<your-username>/f1lab.git
-
-# Push
-git push -u origin main
-```
-
-> **Important**: Per project policy, commits do **not** include the `Co-Authored-By: Claude Code` trailer.
-
----
-
 ## Local Production Verification
 
 Before deploying, verify the production build works:
